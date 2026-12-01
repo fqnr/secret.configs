@@ -1,0 +1,44 @@
+{
+  "scripts": [
+    {
+      "name": "ScriptWatcher",
+      "status": "In Development",
+      "detection": "Unknown",
+      "keysystem": "Keyless",
+      "price": "Free",
+      "pricing": "",
+      "updated": "Not Released Yet",
+      "loadstring": "",
+      "discord": "https://discord.gg/qv9Yy3pEwh",
+      "customTag": "Official ScriptWatcher",
+      "customTagColor": "#ff0000",
+      "website": "https://scriptw.xyz",
+      "preview": "",
+      "skidded": "Not Skidded",
+      "section": "Rivals",
+      "recommended": false,
+      "private": false
+    },
+    {
+      "name": "Dark X",
+      "status": "Working",
+      "detection": "Undetected",
+      "keysystem": "Key System",
+      "keylink": "https://work.ink/3c71/scriptwatcher-key-sharing-darkx",
+      "price": "Free",
+      "pricing": "",
+      "updated": "07/06/2026 at 21:28",
+      "loadstring": "loadstring(game:HttpGet(('https://raw.githubusercontent.com/Merdooon/skibidi-sigma-spec-ter/refs/heads/main/specter')))()",
+      "discord": "https://discord.gg/darkX",
+      "customTag": "",
+      "customTagColor": "#6464FF",
+      "website": "https://darkx-script.com/",
+      "preview": "",
+      "skidded": "Not Skidded",
+      "autoUpdater": "Yes",
+      "section": "Rivals",
+      "recommended": false,
+      "private": false
+    }
+  ]
+}
