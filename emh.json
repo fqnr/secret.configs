@@ -134,7 +134,7 @@
       "keylink": "",
       "price": "Free",
       "pricing": "",
-      "updated": "01/12/2026 at 20:30",
+      "updated": "04/12/2026 at 18:24",
       "loadstring": "loadstring(game:HttpGet(\"https://api.getaura.icu/main.lua\"))()",
       "discord": "https://discord.gg/HVKCVhPemK",
       "customTag": "BETA",
